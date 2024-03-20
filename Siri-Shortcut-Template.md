@@ -20,7 +20,9 @@ If you're a Samsung Smart Monitor user looking for a quick and easy way to chang
 
 - **Device ID:** Replace `YOUR_DEVICE_ID` with the ID of your Samsung Smart Monitor, which can be retrieved by following [this guide](https://github.com/mattracx/smartthings-monitor-input-switch/wiki/Retrieving-Samsung-Device-ID-from-SmartThings-Website).
 - **API Token:** Replace `YOUR_API_TOKEN` with your SmartThings API access token, which can be retrieved by following [this guide](https://github.com/mattracx/smartthings-monitor-input-switch/wiki/Obtaining-a-Samsung-SmartThings-API-Token).
-- **Input Source:** Replace `"YOUR_INPUT_SOURCE_NAME"` with your desired input source (e.g., `"HDMI"`). Please note that Input Sources can be changed through the monitor settings via Remote.
+- **Input Source:** Replace `"YOUR_INPUT_SOURCE_NAME"` with your desired input source (e.g., `"HDMI"`).
+
+**Please note that Input Sources name can be changed through the monitor settings via Remote.**
 
 #### Example JSON Body:
 
